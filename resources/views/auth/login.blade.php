@@ -6,5 +6,6 @@
 <p>Email <input type="email" name="email" value="{{ old('email') }}"></p>
 <p>Kata sandi <input type="password" name="password"></p>
 @error('email') <p>{{ $message }}</p> @enderror
+@error('password') <p>{{ $message }}</p> @enderror
 <button type="submit">Masuk</button>
 </form></body></html>
